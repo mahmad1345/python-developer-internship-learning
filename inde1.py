@@ -6,13 +6,13 @@ print(name[0])
 name = name.upper()
 print("Welcome",name)
 
-# import re
+import re
 
-# text = "I bought 5 books and 10 pens"
+text = "I bought 5 books and 10 pens"
 
-# result = re.findall(r"\d+", text)
+result = re.findall(r"\d+", text)
 
-# print(result)
+print(result)
 
 text = "My email is ahmad@gmail.com"
 
